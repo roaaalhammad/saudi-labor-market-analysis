@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+~$*
+
+# Kept local
+INTERVIEW_NOTES.md
+POWERBI_GUIDE.md
+
+# Original source files: download from GASTAT (see README)
+gastat_q1_2026*.xlsx
+gastat_q2_2026.xlsx
